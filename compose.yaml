@@ -6,7 +6,7 @@ services:
     container_name: modbus-webhook
     restart: unless-stopped
     ports:
-      - "5000:5000"
+      - "5002:5002"
     environment:
       FLASK_ENV: production
     networks:
